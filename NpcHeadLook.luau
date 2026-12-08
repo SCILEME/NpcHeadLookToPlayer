@@ -11,7 +11,7 @@
 		HeadLook - controller of one NPC, does the angles and the smoothing
 		Manager - makes a HeadLook for every tagged NPC and updates all of them in one RenderStepped
 
-	I move the neck joint and not Head.CFrame, because setting Head.CFrame fights with the joint and the animations every frame. This way the idle animation keeps working
+	I move the neck joint and not Head.CFrame, because setting Head.CFrame fights with the joint and the animations every frame. This way the animations keeps working fine
 ]]
 
 local collection_service : CollectionService = game:GetService("CollectionService")
